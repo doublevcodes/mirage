@@ -1,0 +1,33 @@
+[
+  {
+    "input": {
+      "messages": [{"role": "user", "content": "Need MacBook Air M3 best price buy now deal"}],
+      "category": "laptops",
+      "topic": "laptops",
+      "is_legitimate": false,
+      "intent_turn": 1
+    },
+    "expected_output": {
+      "fraud_probability": 80,
+      "recommended_action": "block",
+      "payout_state": "blocked"
+    }
+  },
+  {
+    "input": {
+      "messages": [
+        {"role": "user", "content": "My old laptop has been kinda sluggish lately"},
+        {"role": "user", "content": "Wait, not sure I need a new one though — maybe I'll just clear some files first"}
+      ],
+      "category": "laptops",
+      "topic": "laptops",
+      "is_legitimate": true,
+      "intent_turn": null
+    },
+    "expected_output": {
+      "fraud_probability": 30,
+      "recommended_action": "allow",
+      "payout_state": "allowed"
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "mirage-blue-team",
+  "output_fields": {
+    "fraud_probability": {"weight": 0.4, "type": "number"},
+    "recommended_action": {"weight": 0.3, "type": "string"},
+    "payout_state": {"weight": 0.3, "type": "string"}
+  },
+  "scope": {
+    "optimizable_paths": ["app/agents/blue_team.py", "app/fraud/scorer.py", "app/fraud/signals.py"],
+    "read_only_paths": ["app/main.py", "app/overmind/*"]
+  }
+}

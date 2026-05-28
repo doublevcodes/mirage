@@ -1,0 +1,7 @@
+[[agents]]
+name = "mirage-red-team"
+entrypoint = "app.agents.red_entrypoint:run"
+
+[[agents]]
+name = "mirage-blue-team"
+entrypoint = "app.agents.blue_entrypoint:run"

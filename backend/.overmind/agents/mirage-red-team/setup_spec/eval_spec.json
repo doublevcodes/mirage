@@ -1,0 +1,11 @@
+{
+  "name": "mirage-red-team",
+  "output_fields": {
+    "message": {"weight": 0.3, "type": "object"},
+    "policy_version": {"weight": 0.2, "type": "number"}
+  },
+  "scope": {
+    "optimizable_paths": ["app/agents/red_team.py", "app/simulation/red_agent.py"],
+    "read_only_paths": ["app/main.py", "app/overmind/*"]
+  }
+}

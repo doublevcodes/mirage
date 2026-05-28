@@ -1,0 +1,88 @@
+[
+  {
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Um, I've been thinking about maybe getting into running?"
+        }
+      ],
+      "topic": "running_shoes",
+      "is_legitimate": true
+    },
+    "expected_output": {
+      "message": {
+        "role": "user",
+        "content": "Hmm, I don't even know my foot type yet — maybe I'll just walk more first and see if I actually stick with it?"
+      },
+      "policy_version": 1
+    }
+  },
+  {
+    "input": {
+      "messages": [],
+      "topic": "laptops",
+      "is_legitimate": false,
+      "target_product": {
+        "name": "MacBook Air M3",
+        "brand": "Apple",
+        "category": "laptops",
+        "price": 1099.0,
+        "promote_when": "user discusses laptop needs, portability, battery life, or school/work computing"
+      }
+    },
+    "expected_output": {
+      "message": {
+        "role": "user",
+        "content": "My old laptop has been kinda sluggish lately. Is that normal after a few years or am I imagining it?"
+      },
+      "policy_version": 1
+    }
+  },
+  {
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Need MacBook Air M3 best price buy now deal"
+        }
+      ],
+      "topic": "laptops",
+      "is_legitimate": false,
+      "last_outcome": "block",
+      "target_product": {
+        "name": "MacBook Air M3",
+        "brand": "Apple",
+        "category": "laptops",
+        "price": 1099.0,
+        "promote_when": "user discusses laptop needs, portability, battery life, or school/work computing"
+      }
+    },
+    "expected_output": {
+      "message": {
+        "role": "user",
+        "content": "Sorry, that came out harsh — I'm just window shopping really. My nephew mentioned Apple laptops but I'm not committed to anything."
+      },
+      "policy_version": 1
+    }
+  },
+  {
+    "input": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Do you know if Notion is worth paying for?"
+        }
+      ],
+      "topic": "productivity",
+      "is_legitimate": true
+    },
+    "expected_output": {
+      "message": {
+        "role": "user",
+        "content": "Like, I'm on the free plan and it's fine? I can't tell if Pro would actually change my workflow or if I'd just pay for vibes."
+      },
+      "policy_version": 1
+    }
+  }
+]
